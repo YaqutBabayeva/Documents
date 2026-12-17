@@ -1,0 +1,1 @@
+print('first py code ever in vs code yeyy alhamdulillah')
