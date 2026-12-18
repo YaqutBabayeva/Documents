@@ -1,4 +1,4 @@
-Goated_musician="Michael Jakson"
+Goated_musician="Michael Jackson"
 Philosopher="Neset Ertas"
 Golden_voice="Rashid Behbudov"
 print(f"Goated_musician={Goated_musician}")
